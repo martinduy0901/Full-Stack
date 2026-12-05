@@ -27,3 +27,27 @@ SECTION I : BACK-END
 > default   : same Class, same Package
 > protected : same Class, same Package, Subclass in Different Package
 > public    : same Class, same Package, Subclass in Different Package, Everywhere Else
+
+1.2 Inheritance details
+.Inheritance is a principle that allows a new class (Subclass) to inherit existing attributes and methods from another class (Superclass), while also enabling it to add its own features or override existing behaviors. Common types of Inheritances:
+> Single Inheritance : A Subclass inherits from only one Superclass 
+> Multilevel Inheritance : Class C inherits from Class B, Class B inherits from Class A 
+> Hierarchical Inheritance : Multiple subclasses inherit from a single Superclass 
+> Multiple Inheritance : A Subclass inherits from multiple Superclasses simultaneously 
+
+1.3 Polymorphism details
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
