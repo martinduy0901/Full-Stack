@@ -36,6 +36,14 @@ SECTION I : BACK-END
 > Multiple Inheritance : A Subclass inherits from multiple Superclasses simultaneously 
 
 1.3 Polymorphism details
+.Polymorphism is a principle that allows the same action (method) to be performed in many different ways depending on the specific object executing it. There are 2 common types: 
+> Overriding  : Occurs when a Subclass @Override a method of its Superclass. A reference variable of the Superclass type can point to an object of a Subclass, and the program automatically invokes the specific Subclass version of the method at runtime
+> Overloading : Occurs within the same class, when multiple methods have the same name but different parameters (different number or data types of parameters) 
+
+1.4 Abstraction details
+. Abstraction is a principle that focuses on WHAT NEEDS to be done, rather than HOW is it done. Helping hide unnecessary processing steps and exposing only what is essential to users or other classess. 2 common types:
+> Abstract Class : Use the "abstract" keyword before the class name and before methods that do not yet have a body
+> Interface      : Acts as a contract specifying a list of actions that an implementing class (implements) must carry out.
 
 
 
