@@ -1,0 +1,29 @@
+SECTIONS: 
+I. Back-End
+II. Font-End
+III. Database 
+IV. Operations
+
+
+***********
+SECTION I : BACK-END 
+.OOP ? : OOP stands for Object-Oriented Programming. It is a programming paradigm that organizes sofware around OBJECTS-bundles of DATA (attributes/properties) and BEHAVIOR (methods/functions) - rather than just standalone functions and logic
+.Core Concepts of OOP 
+> Class : A blueprint or template that defines the properties and behaviors an object will have (a Car class) 
+> Oject : A concrete instance of a class created at runtime, holding actual values (a red Toyota with speed = 60) 
+.The Four Pillars of OOP 
+1) Encapsulation 
+> Bundling data and methods that operate on that data inside a class, while restricting direct external access (using access modifiers like PRIVATE or PROTECTED) and exposing controlled interfaces (like getters/setters or public methods)
+2) Inheritance
+> Allowing a child (subclass) to reuse and extend properties and behavior from a parent (superclass), reducing code duplication (ElectricCar inheriting from Car) 
+3) Polymorphism 
+> Allowing different classes to respond to the same method call in their own way - commonly through method overriding (runtime) or method overloading (compile-time)
+4) Abstraction 
+> Hiding complex internal implementation details and exposing only the essential features via abstract classess or interfaces
+
+1.1 Encapsulation details 
+.Access Modifiers : keywords that determine the level of acccess allowed to attributes, methods or classes from other parts of a program. Include four main levels: 
+> private   : same Class
+> default   : same Class, same Package
+> protected : same Class, same Package, Subclass in Different Package
+> public    : same Class, same Package, Subclass in Different Package, Everywhere Else
