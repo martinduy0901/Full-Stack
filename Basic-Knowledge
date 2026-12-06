@@ -10,7 +10,7 @@ SECTION I : BACK-END
 .OOP ? : OOP stands for Object-Oriented Programming. It is a programming paradigm that organizes sofware around OBJECTS-bundles of DATA (attributes/properties) and BEHAVIOR (methods/functions) - rather than just standalone functions and logic
 .Core Concepts of OOP 
 > Class : A blueprint or template that defines the properties and behaviors an object will have (a Car class) 
-> Oject : A concrete instance of a class created at runtime, holding actual values (a red Toyota with speed = 60) 
+> Object : A concrete instance of a class created at runtime, holding actual values (a red Toyota with speed = 60) 
 .The Four Pillars of OOP 
 1) Encapsulation 
 > Bundling data and methods that operate on that data inside a class, while restricting direct external access (using access modifiers like PRIVATE or PROTECTED) and exposing controlled interfaces (like getters/setters or public methods)
