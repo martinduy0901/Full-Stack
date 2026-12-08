@@ -7,46 +7,66 @@ IV. Operations
 
 ***********
 SECTION I : BACK-END 
-.OOP ? : OOP stands for Object-Oriented Programming. It is a programming paradigm that organizes sofware around OBJECTS-bundles of DATA (attributes/properties) and BEHAVIOR (methods/functions) - rather than just standalone functions and logic
+1) OOP : OOP stands for Object-Oriented Programming. It is a programming paradigm that organizes sofware around OBJECTS-bundles of DATA (attributes/properties) and BEHAVIOR (methods/functions) - rather than just standalone functions and logic
 .Core Concepts of OOP 
 > Class : A blueprint or template that defines the properties and behaviors an object will have (a Car class) 
 > Object : A concrete instance of a class created at runtime, holding actual values (a red Toyota with speed = 60) 
 .The Four Pillars of OOP 
-1) Encapsulation 
+- Encapsulation 
 > Bundling data and methods that operate on that data inside a class, while restricting direct external access (using access modifiers like PRIVATE or PROTECTED) and exposing controlled interfaces (like getters/setters or public methods)
-2) Inheritance
+- Inheritance
 > Allowing a child (subclass) to reuse and extend properties and behavior from a parent (superclass), reducing code duplication (ElectricCar inheriting from Car) 
-3) Polymorphism 
+- Polymorphism 
 > Allowing different classes to respond to the same method call in their own way - commonly through method overriding (runtime) or method overloading (compile-time)
-4) Abstraction 
+- Abstraction 
 > Hiding complex internal implementation details and exposing only the essential features via abstract classess or interfaces
 
-1.1 Encapsulation details 
+1.1 Encapsulation 
 .Access Modifiers : keywords that determine the level of acccess allowed to attributes, methods or classes from other parts of a program. Include four main levels: 
 > private   : same Class
 > default   : same Class, same Package
 > protected : same Class, same Package, Subclass in Different Package
 > public    : same Class, same Package, Subclass in Different Package, Everywhere Else
 
-1.2 Inheritance details
+1.2 Inheritance 
 .Inheritance is a principle that allows a new class (Subclass) to inherit existing attributes and methods from another class (Superclass), while also enabling it to add its own features or override existing behaviors. Common types of Inheritances:
 > Single Inheritance : A Subclass inherits from only one Superclass 
 > Multilevel Inheritance : Class C inherits from Class B, Class B inherits from Class A 
 > Hierarchical Inheritance : Multiple subclasses inherit from a single Superclass 
 > Multiple Inheritance : A Subclass inherits from multiple Superclasses simultaneously 
 
-1.3 Polymorphism details
+1.3 Polymorphism 
 .Polymorphism is a principle that allows the same action (method) to be performed in many different ways depending on the specific object executing it. There are 2 common types: 
 > Overriding  : Occurs when a Subclass @Override a method of its Superclass. A reference variable of the Superclass type can point to an object of a Subclass, and the program automatically invokes the specific Subclass version of the method at runtime
 > Overloading : Occurs within the same class, when multiple methods have the same name but different parameters (different number or data types of parameters) 
 
-1.4 Abstraction details
-. Abstraction is a principle that focuses on WHAT NEEDS to be done, rather than HOW is it done. Helping hide unnecessary processing steps and exposing only what is essential to users or other classess. 2 common types:
+1.4 Abstraction 
+.Abstraction is a principle that focuses on WHAT NEEDS to be done, rather than HOW is it done. Helping hide unnecessary processing steps and exposing only what is essential to users or other classess. 2 common types:
 > Abstract Class : Use the "abstract" keyword before the class name and before methods that do not yet have a body
 > Interface      : Acts as a contract specifying a list of actions that an implementing class (implements) must carry out.
 
+2) S.O.L.I.D Principles : is a set of five OOP principles that help make code easier to read, maintain, and scale, while reducing "chain-reaction breakages" when adding new features.
+.Singple-Responsibility Principle
+.Open/Closed Principle
+.Liskov Substitution Principle
+.Interface Segregation Principle
+.Dependency Inversion Priciple
 
+2.1 Singple-Responsibility Principle 
+.A Class or Module should have only one reasion to change (meaning it takes on only one primary responsibility) 
 
+2.2 Open/Closed Principle
+.Software enities (Classes, modules, functions,...) should be open for extension, but closed for modification of existing code
+
+2.3 Liskov Substitution Principle
+.Objects of a SuperClass should be replaceable with objects of a SubClass without breaking the correctness of the program
+
+2.4 Interface Segregation Principle
+.Do not force a class to implement methods it does not use 
+
+2.5 Dependency Inversion Priciple
+.High-level Modules (Business Logic) should not depend on low-level modules (infrastructure details); both shoule depend on Abstractions (interfaces or abstract classes)
+.Abstractions should not depend on details; details should depend on AbstractionsCho
 
 
 
